@@ -8,12 +8,13 @@ The use of FIX is an unscientific (theoryless) 'noise' removal system, and I str
 
 Faking a FEAT Run: Test 1
 -------------------------
-    . ${DIR_PIPE}/epitome/modules/pre/init_epi high 0 alt+z scale normal >> ${DIR_DATA}/${DIR_EXPT}/${SUB}/cmd_141121_112032_REST-FIX-1.sh
-    . ${DIR_PIPE}/epitome/modules/pre/linreg_calc_fsl high corratio 12 >> ${DIR_DATA}/${DIR_EXPT}/${SUB}/cmd_141121_112032_REST-FIX-1.sh
-    . ${DIR_PIPE}/epitome/modules/pre/linreg_fs2epi_fsl >> ${DIR_DATA}/${DIR_EXPT}/${SUB}/cmd_141121_112032_REST-FIX-1.sh
-    . ${DIR_PIPE}/epitome/modules/pre/gen_regressors scaled >> ${DIR_DATA}/${DIR_EXPT}/${SUB}/cmd_141121_112032_REST-FIX-1.sh
-    . ${DIR_PIPE}/epitome/modules/pre/filter scaled 1 off on off on on >> ${DIR_DATA}/${DIR_EXPT}/${SUB}/cmd_141121_112032_REST-FIX-1.sh
-    . ${DIR_PIPE}/epitome/modules/pre/linreg_epi2mni_fsl filtered 3.0 >> ${DIR_DATA}/${DIR_EXPT}/${SUB}/cmd_141121_112032_REST-FIX-1.sh
+    . ${DIR_PIPE}/epitome/modules/pre/init_epi high 0 alt+z scale normal
+    . ${DIR_PIPE}/epitome/modules/pre/linreg_calc_fsl high corratio 12
+    . ${DIR_PIPE}/epitome/modules/pre/linreg_fs2epi_fsl
+    . ${DIR_PIPE}/epitome/modules/pre/gen_regressors scaled
+    . ${DIR_PIPE}/epitome/modules/pre/filter scaled 1 off on off on on
+    . ${DIR_PIPE}/epitome/modules/pre/volsmooth filtered EPI_mask 5.0
+    . ${DIR_PIPE}/epitome/modules/pre/ica volsmooth EPI_mask
 
 Then in the ica_fix module:
 
