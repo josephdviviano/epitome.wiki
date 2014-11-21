@@ -18,7 +18,10 @@ Faking a FEAT Run: Test 1
 Then in the ica_fix module:
 
     mkdir MELODIC.${ID}.${NUM}/reg
+    mkdir 
     cp anat_EPI_brain.nii.gz MELODIC.${ID}.${NUM}/reg/example_func.nii.gz
     cp anat_T1_brain.nii.gz MELODIC.${ID}.${NUM}/reg/highres.nii.gz
+    3dcopy ${DIR_AFNI}/MNI_avg152T1+tlrc ${SESS}/MELODIC.${ID}.${NUM}.ica/reg/standard.nii.gz
+    
 
 
