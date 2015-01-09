@@ -9,9 +9,3 @@ To use FIX, you need to use FSL registration tools and closely approximate the p
     . ${DIR_PIPE}/epitome/modules/pre/filter scaled 1 off on off on on
     . ${DIR_PIPE}/epitome/modules/pre/volsmooth filtered EPI_mask 5.0
     . ${DIR_PIPE}/epitome/modules/pre/ica volsmooth EPI_mask
-
-
-Personal Rant
--------------
-The use of FIX is a 'noise' removal system, and I strongly suggest you *** DO NOT *** use it until it is better validated. However, I'm working through this because many neuroimagers aren't very interested in this validation and will use any tool [Stephen Smith](http://www.fmrib.ox.ac.uk/team/principal-investigators/stephen-smith/portrait/@@images/334b4f0f-bbcf-4758-a6a3-e2bccf2a0262.png) tells them to.
-
